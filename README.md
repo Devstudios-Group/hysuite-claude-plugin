@@ -9,8 +9,10 @@ HYSUITE est la plateforme de DEVSTUDIOS GROUP qui réunit le CRM, les conversati
   - `relance-prospects` : repère les prospects à relancer, résume le dernier échange et prépare une relance WhatsApp Cloud par template approuvé.
   - `preparation-rendez-vous` : rassemble prospect, historique et biens du catalogue dans un briefing avant rendez-vous.
   - `partage-visite-virtuelle` : crée un lien de visite virtuelle pour un prospect et le partage par template WhatsApp Cloud.
-- **Commands** : `/hysuite:relance-prospects`, `/hysuite:preparation-rendez-vous`, `/hysuite:partage-visite-virtuelle`.
-- **Agent** : `conseiller-crm`, pour un suivi commercial de bout en bout.
+  - `situation-matin` : produit la situation du matin pour la direction, avec faits sourcés et données liées.
+  - `rapport-direction` : produit un rapport d'activité ou de pipeline à la demande.
+- **Commands** : `/hysuite:relance-prospects`, `/hysuite:preparation-rendez-vous`, `/hysuite:partage-visite-virtuelle`, `/hysuite:situation-matin`.
+- **Agents** : `conseiller-crm`, pour un suivi commercial de bout en bout ; `assistant-direction`, pour la situation du matin et les rapports de direction.
 
 ## Prérequis
 
@@ -19,7 +21,7 @@ HYSUITE est la plateforme de DEVSTUDIOS GROUP qui réunit le CRM, les conversati
 
 ## Sécurité
 
-Les actions qui écrivent (création de session de visite, vérification de domaine, envoi WhatsApp) demandent un paramètre `confirm` et les skills n'envoient rien sans votre accord explicite. Les données restent limitées au compte HYSUITE connecté.
+Les actions qui écrivent (création de session de visite, vérification de domaine, envoi WhatsApp) demandent un paramètre `confirm` et les skills n'envoient rien sans votre accord explicite. L'assistant de direction reste en lecture seule. Les données restent limitées au compte HYSUITE connecté.
 
 ## Liens
 
