@@ -32,4 +32,4 @@ Les actions qui écrivent (création de session de visite, vérification de doma
 
 ## Licence
 
-Licence propriétaire DEVSTUDIOS GROUP. Usage réservé aux comptes HYSUITE actifs.
+Licence propriétaire DEVSTUDIOS GROUP, tous droits réservés. Usage réservé aux comptes HYSUITE actifs, selon les [Conditions d'utilisation](https://hysuite.net/legal/cgu.html). Anthropic est autorisé à distribuer ce plugin, sans modification, dans son annuaire de plugins Claude.
