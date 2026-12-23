@@ -9,6 +9,8 @@ HYSUITE est la plateforme de DEVSTUDIOS GROUP qui réunit le CRM, les conversati
   - `relance-prospects` : repère les prospects à relancer, résume le dernier échange et prépare une relance WhatsApp Cloud par template approuvé.
   - `preparation-rendez-vous` : rassemble prospect, historique et biens du catalogue dans un briefing avant rendez-vous.
   - `partage-visite-virtuelle` : crée un lien de visite virtuelle pour un prospect et le partage par template WhatsApp Cloud.
+- **Commands** : `/hysuite:relance-prospects`, `/hysuite:preparation-rendez-vous`, `/hysuite:partage-visite-virtuelle`.
+- **Agent** : `conseiller-crm`, pour un suivi commercial de bout en bout.
 
 ## Prérequis
 
