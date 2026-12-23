@@ -8,6 +8,7 @@
     "url": "https://hysuite.net"
   },
   "homepage": "https://hysuite.net/legal/documentation-mcp.html",
+  "privacyPolicyUrl": "https://hysuite.net/legal/politique-confidentialite.html",
   "repository": "https://github.com/Devstudios-Group/hysuite-claude-plugin",
   "license": "SEE LICENSE IN LICENSE.txt",
   "keywords": [
