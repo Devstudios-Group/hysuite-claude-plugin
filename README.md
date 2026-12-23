@@ -1,0 +1,31 @@
+# HYSUITE pour Claude
+
+HYSUITE est la plateforme de DEVSTUDIOS GROUP qui réunit le CRM, les conversations clients, les rendez-vous, le catalogue de biens, les visites virtuelles et l'envoi WhatsApp Cloud. Ce plugin connecte Claude à votre compte HYSUITE : vous retrouvez un prospect, relisez ses échanges, préparez un rendez-vous ou partagez une visite virtuelle sans quitter la conversation.
+
+## Contenu
+
+- **Connecteur** `hysuite` : serveur MCP distant `https://mcp.hysuite.net/mcp`. La connexion se fait par OAuth avec votre compte HYSUITE ; aucune clé n'est stockée dans le plugin.
+- **Skills** :
+  - `relance-prospects` : repère les prospects à relancer, résume le dernier échange et prépare une relance WhatsApp Cloud par template approuvé.
+  - `preparation-rendez-vous` : rassemble prospect, historique et biens du catalogue dans un briefing avant rendez-vous.
+  - `partage-visite-virtuelle` : crée un lien de visite virtuelle pour un prospect et le partage par template WhatsApp Cloud.
+
+## Prérequis
+
+- Un compte HYSUITE actif.
+- Pour l'envoi de messages : un numéro WhatsApp Cloud connecté au compte et au moins un template approuvé par Meta.
+
+## Sécurité
+
+Les actions qui écrivent (création de session de visite, vérification de domaine, envoi WhatsApp) demandent un paramètre `confirm` et les skills n'envoient rien sans votre accord explicite. Les données restent limitées au compte HYSUITE connecté.
+
+## Liens
+
+- Documentation : https://hysuite.net/legal/documentation-mcp.html
+- Support : https://hysuite.net/legal/contact.html
+- Confidentialité : https://hysuite.net/legal/politique-confidentialite.html
+- Conditions d'utilisation : https://hysuite.net/legal/cgu.html
+
+## Licence
+
+Licence propriétaire DEVSTUDIOS GROUP, voir `LICENSE.txt`.

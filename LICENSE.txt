@@ -1,0 +1,109 @@
+================================================================================
+HYSUITE — PLUGIN CLAUDE — LICENCE PROPRIÉTAIRE / PROPRIETARY LICENSE
+DEVSTUDIOS GROUP
+================================================================================
+
+En cas de divergence d’interprétation, la version française prévaut.
+In case of conflict, the French version prevails.
+
+--------------------------------------------------------------------------------
+FRANÇAIS
+--------------------------------------------------------------------------------
+
+Copyright (c) DEVSTUDIOS GROUP — Tous droits réservés.
+
+Éditeur :
+  DEVSTUDIOS GROUP
+  Société à responsabilité limitée (SARL)
+  RC Casablanca n° 683837
+  ICE 003768503000024
+  Siège social : 77 Rue Mohamed Smiha, Étage 10 N°57, Casablanca – Maroc
+  contact@devstudiosgroup.com — www.devstudiosgroup.com
+  Marque / plateforme : HYSUITE (hysuite.net) — contact@hysuite.net
+
+Le présent plugin (manifeste, configuration du connecteur, skills, icône), ainsi
+que la marque HYSUITE, les interfaces et logiciels associés, sont la propriété de
+DEVSTUDIOS GROUP ou font l'objet d'une licence dont elle dispose.
+
+Droit d'usage :
+  Vous êtes autorisé à installer et utiliser ce plugin uniquement pour accéder à
+  la plateforme HYSUITE dans le cadre d'un compte HYSUITE actif ou d'un partenariat
+  conclu avec DEVSTUDIOS GROUP, conformément aux Conditions générales d'utilisation
+  (https://hysuite.net/legal/cgu.html) et, le cas échéant, au contrat partenaire.
+
+Diffusion autorisée :
+  DEVSTUDIOS GROUP autorise Anthropic à héberger, référencer et distribuer ce
+  plugin, sans modification, dans ses annuaires et places de marché de plugins
+  Claude.
+
+Interdictions :
+  Toute autre reproduction, représentation, redistribution, sous-licence, vente ou
+  modification en vue de redistribution, totale ou partielle, sans autorisation
+  écrite préalable de DEVSTUDIOS GROUP est interdite.
+
+Droit applicable :
+  Droit marocain. Mentions légales :
+  https://hysuite.net/legal/mentions-legales.html
+
+LE PLUGIN EST FOURNI « EN L'ÉTAT », SANS GARANTIE D'AUCUNE SORTE.
+
+--------------------------------------------------------------------------------
+ENGLISH
+--------------------------------------------------------------------------------
+
+Copyright (c) DEVSTUDIOS GROUP — All rights reserved.
+
+Publisher:
+  DEVSTUDIOS GROUP
+  Limited liability company (SARL)
+  Trade Register Casablanca No. 683837
+  ICE 003768503000024
+  Registered office: 77 Rue Mohamed Smiha, Floor 10 No. 57, Casablanca – Morocco
+  contact@devstudiosgroup.com — www.devstudiosgroup.com
+  Brand / platform: HYSUITE (hysuite.net) — contact@hysuite.net
+
+This plugin (manifest, connector configuration, skills, icon), the HYSUITE brand,
+related interfaces and software are the property of DEVSTUDIOS GROUP or are used
+under a licence held by DEVSTUDIOS GROUP.
+
+Grant of use:
+  You may install and use this plugin solely to access the HYSUITE platform in
+  connection with an active HYSUITE account or a partnership agreement with
+  DEVSTUDIOS GROUP, subject to the Terms of Use (https://hysuite.net/legal/cgu.html)
+  and, where applicable, the partner contract.
+
+Permitted distribution:
+  DEVSTUDIOS GROUP permits Anthropic to host, list and distribute this plugin,
+  unmodified, in its Claude plugin directories and marketplaces.
+
+Restrictions:
+  Any other reproduction, representation, redistribution, sublicensing, sale, or
+  modification for redistribution, in whole or in part, without prior written
+  permission from DEVSTUDIOS GROUP is prohibited.
+
+Governing law:
+  Moroccan law. Legal notice:
+  https://hysuite.net/legal/mentions-legales.html
+
+THE PLUGIN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+--------------------------------------------------------------------------------
+العربية (ملخص)
+--------------------------------------------------------------------------------
+
+حقوق النشر (c) DEVSTUDIOS GROUP — جميع الحقوق محفوظة.
+
+الناشر: DEVSTUDIOS GROUP (ش.ذ.م.م)، السجل التجاري بالدار البيضاء رقم 683837،
+ICE 003768503000024، المقر: 77 شارع محمد سميحة، الطابق 10 رقم 57، الدار البيضاء – المغرب.
+العلامة / المنصة: HYSUITE (hysuite.net).
+
+يُسمح بتثبيت هذه الإضافة واستخدامها فقط للوصول إلى منصة HYSUITE في إطار حساب نشط
+أو شراكة مع DEVSTUDIOS GROUP، وفق شروط الاستخدام:
+https://hysuite.net/legal/cgu.html
+
+يُسمح لشركة Anthropic باستضافة الإضافة وتوزيعها دون تعديل في أدلة إضافات Claude.
+يُمنع أي نسخ آخر أو إعادة توزيع أو بيع أو تعديل بغرض إعادة التوزيع دون إذن كتابي مسبق.
+القانون الواجب التطبيق: القانون المغربي.
+الإضافة تُقدَّم «كما هي» دون أي ضمان.
+
+في حال التعارض، تعتمد النسخة الفرنسية.
