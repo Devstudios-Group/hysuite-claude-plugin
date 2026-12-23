@@ -32,4 +32,4 @@ Les actions qui écrivent (création de session de visite, vérification de doma
 
 ## Licence
 
-Licence propriétaire DEVSTUDIOS GROUP, voir `LICENSE.txt`.
+Licence propriétaire DEVSTUDIOS GROUP. Usage réservé aux comptes HYSUITE actifs.

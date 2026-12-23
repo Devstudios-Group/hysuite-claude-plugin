@@ -18,8 +18,7 @@ Copyright (c) DEVSTUDIOS GROUP — Tous droits réservés.
   RC Casablanca n° 683837
   ICE 003768503000024
   Siège social : 77 Rue Mohamed Smiha, Étage 10 N°57, Casablanca – Maroc
-  contact@devstudiosgroup.com — www.devstudiosgroup.com
-  Marque / plateforme : HYSUITE (hysuite.net) — contact@hysuite.net
+  Marque / plateforme : HYSUITE
 
 Le présent plugin (manifeste, configuration du connecteur, skills, icône), ainsi
 que la marque HYSUITE, les interfaces et logiciels associés, sont la propriété de
@@ -28,8 +27,8 @@ DEVSTUDIOS GROUP ou font l'objet d'une licence dont elle dispose.
 Droit d'usage :
   Vous êtes autorisé à utiliser ce plugin uniquement pour accéder à
   la plateforme HYSUITE dans le cadre d'un compte HYSUITE actif ou d'un partenariat
-  conclu avec DEVSTUDIOS GROUP, conformément aux Conditions générales d'utilisation
-  (https://hysuite.net/legal/cgu.html) et, le cas échéant, au contrat partenaire.
+  conclu avec DEVSTUDIOS GROUP, conformément aux Conditions générales d'utilisation HYSUITE
+  et, le cas échéant, au contrat partenaire.
 
 Diffusion autorisée :
   DEVSTUDIOS GROUP autorise Anthropic à héberger, référencer et distribuer ce
@@ -42,8 +41,7 @@ Interdictions :
   écrite préalable de DEVSTUDIOS GROUP est interdite.
 
 Droit applicable :
-  Droit marocain. Mentions légales :
-  https://hysuite.net/legal/mentions-legales.html
+  Droit marocain.
 
 LE PLUGIN EST FOURNI « EN L'ÉTAT », SANS GARANTIE D'AUCUNE SORTE.
 
@@ -59,8 +57,7 @@ Publisher:
   Trade Register Casablanca No. 683837
   ICE 003768503000024
   Registered office: 77 Rue Mohamed Smiha, Floor 10 No. 57, Casablanca – Morocco
-  contact@devstudiosgroup.com — www.devstudiosgroup.com
-  Brand / platform: HYSUITE (hysuite.net) — contact@hysuite.net
+  Brand / platform: HYSUITE
 
 This plugin (manifest, connector configuration, skills, icon), the HYSUITE brand,
 related interfaces and software are the property of DEVSTUDIOS GROUP or are used
@@ -69,8 +66,8 @@ under a licence held by DEVSTUDIOS GROUP.
 Grant of use:
   You may use this plugin solely to access the HYSUITE platform in
   connection with an active HYSUITE account or a partnership agreement with
-  DEVSTUDIOS GROUP, subject to the Terms of Use (https://hysuite.net/legal/cgu.html)
-  and, where applicable, the partner contract.
+  DEVSTUDIOS GROUP, subject to the HYSUITE Terms of Use and, where applicable,
+  the partner contract.
 
 Permitted distribution:
   DEVSTUDIOS GROUP permits Anthropic to host, list and distribute this plugin,
@@ -82,8 +79,7 @@ Restrictions:
   permission from DEVSTUDIOS GROUP is prohibited.
 
 Governing law:
-  Moroccan law. Legal notice:
-  https://hysuite.net/legal/mentions-legales.html
+  Moroccan law.
 
 THE PLUGIN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
 
@@ -95,11 +91,10 @@ THE PLUGIN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
 
 الناشر: DEVSTUDIOS GROUP (ش.ذ.م.م)، السجل التجاري بالدار البيضاء رقم 683837،
 ICE 003768503000024، المقر: 77 شارع محمد سميحة، الطابق 10 رقم 57، الدار البيضاء – المغرب.
-العلامة / المنصة: HYSUITE (hysuite.net).
+العلامة / المنصة: HYSUITE.
 
 يُسمح باستخدام هذه الإضافة فقط للوصول إلى منصة HYSUITE في إطار حساب نشط
-أو شراكة مع DEVSTUDIOS GROUP، وفق شروط الاستخدام:
-https://hysuite.net/legal/cgu.html
+أو شراكة مع DEVSTUDIOS GROUP، وفق شروط استخدام HYSUITE.
 
 يُسمح لشركة Anthropic باستضافة الإضافة وتوزيعها دون تعديل في أدلة إضافات Claude.
 يُمنع أي نسخ آخر أو إعادة توزيع أو بيع أو تعديل بغرض إعادة التوزيع دون إذن كتابي مسبق.
