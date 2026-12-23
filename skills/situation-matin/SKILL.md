@@ -25,7 +25,7 @@ La période par défaut va d'hier 00:00 à maintenant, dans le fuseau du compte 
 
 ## Rapport
 
-Suis le standard de `assistant-direction` :
+Rédige le rapport en six blocs :
 
 1. Cadre
 2. À traiter — conversations en attente ou non lues, avec prospect et dernier message

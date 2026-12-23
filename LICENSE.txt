@@ -20,8 +20,7 @@ Copyright (c) DEVSTUDIOS GROUP — Tous droits réservés.
   Siège social : 77 Rue Mohamed Smiha, Étage 10 N°57, Casablanca – Maroc
   Marque / plateforme : HYSUITE
 
-Le présent plugin (manifeste, configuration du connecteur, skills, icône), ainsi
-que la marque HYSUITE, les interfaces et logiciels associés, sont la propriété de
+Le présent plugin, ainsi que la marque HYSUITE, les interfaces et logiciels associés, sont la propriété de
 DEVSTUDIOS GROUP ou font l'objet d'une licence dont elle dispose.
 
 Droit d'usage :
@@ -32,8 +31,7 @@ Droit d'usage :
 
 Diffusion autorisée :
   DEVSTUDIOS GROUP autorise Anthropic à héberger, référencer et distribuer ce
-  plugin, sans modification, dans ses annuaires et places de marché de plugins
-  Claude.
+  plugin, sans modification, dans son annuaire de plugins Claude.
 
 Interdictions :
   Toute autre reproduction, représentation, redistribution, sous-licence, vente ou
@@ -59,8 +57,7 @@ Publisher:
   Registered office: 77 Rue Mohamed Smiha, Floor 10 No. 57, Casablanca – Morocco
   Brand / platform: HYSUITE
 
-This plugin (manifest, connector configuration, skills, icon), the HYSUITE brand,
-related interfaces and software are the property of DEVSTUDIOS GROUP or are used
+This plugin, the HYSUITE brand, related interfaces and software are the property of DEVSTUDIOS GROUP or are used
 under a licence held by DEVSTUDIOS GROUP.
 
 Grant of use:
@@ -71,7 +68,7 @@ Grant of use:
 
 Permitted distribution:
   DEVSTUDIOS GROUP permits Anthropic to host, list and distribute this plugin,
-  unmodified, in its Claude plugin directories and marketplaces.
+  unmodified, in its Claude plugin directory.
 
 Restrictions:
   Any other reproduction, representation, redistribution, sublicensing, sale, or

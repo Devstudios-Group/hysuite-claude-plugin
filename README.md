@@ -4,7 +4,7 @@ HYSUITE est la plateforme de DEVSTUDIOS GROUP qui réunit le CRM, les conversati
 
 ## Contenu
 
-- **Connecteur** `hysuite` : serveur MCP distant `https://mcp.hysuite.net/mcp`. La connexion se fait par OAuth avec votre compte HYSUITE ; aucune clé n'est stockée dans le plugin.
+- **Connecteur** `hysuite` : serveur MCP distant HYSUITE. La connexion se fait par OAuth avec votre compte HYSUITE ; aucune clé n'est stockée dans le plugin.
 - **Skills** :
   - `relance-prospects` : repère les prospects à relancer, résume le dernier échange et prépare une relance WhatsApp Cloud par template approuvé.
   - `preparation-rendez-vous` : rassemble prospect, historique et biens du catalogue dans un briefing avant rendez-vous.
@@ -25,10 +25,10 @@ Les actions qui écrivent (création de session de visite, vérification de doma
 
 ## Liens
 
-- Documentation : https://hysuite.net/legal/documentation-mcp.html
-- Support : https://hysuite.net/legal/contact.html
-- Confidentialité : https://hysuite.net/legal/politique-confidentialite.html
-- Conditions d'utilisation : https://hysuite.net/legal/cgu.html
+- [Documentation](https://hysuite.net/legal/documentation-mcp.html)
+- [Support](https://hysuite.net/legal/contact.html)
+- [Confidentialité](https://hysuite.net/legal/politique-confidentialite.html)
+- [Conditions d'utilisation](https://hysuite.net/legal/cgu.html)
 
 ## Licence
 

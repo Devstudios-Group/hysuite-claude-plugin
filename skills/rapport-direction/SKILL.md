@@ -28,7 +28,7 @@ Pagination `per_page` 100, plafond 5 pages par liste. Au-delà, déclare la tron
 
 ## Rapport
 
-Suis le standard de `assistant-direction` : cadre, faits, liens, écarts, lecture, décisions.
+Rédige le rapport en six blocs : cadre, faits, liens, écarts, lecture, décisions. Chaque chiffre vient d'une réponse d'outil.
 
 Ajoute, quand les données existent :
 
