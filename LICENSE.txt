@@ -26,7 +26,7 @@ que la marque HYSUITE, les interfaces et logiciels associés, sont la propriét�
 DEVSTUDIOS GROUP ou font l'objet d'une licence dont elle dispose.
 
 Droit d'usage :
-  Vous êtes autorisé à installer et utiliser ce plugin uniquement pour accéder à
+  Vous êtes autorisé à utiliser ce plugin uniquement pour accéder à
   la plateforme HYSUITE dans le cadre d'un compte HYSUITE actif ou d'un partenariat
   conclu avec DEVSTUDIOS GROUP, conformément aux Conditions générales d'utilisation
   (https://hysuite.net/legal/cgu.html) et, le cas échéant, au contrat partenaire.
@@ -67,7 +67,7 @@ related interfaces and software are the property of DEVSTUDIOS GROUP or are used
 under a licence held by DEVSTUDIOS GROUP.
 
 Grant of use:
-  You may install and use this plugin solely to access the HYSUITE platform in
+  You may use this plugin solely to access the HYSUITE platform in
   connection with an active HYSUITE account or a partnership agreement with
   DEVSTUDIOS GROUP, subject to the Terms of Use (https://hysuite.net/legal/cgu.html)
   and, where applicable, the partner contract.
@@ -97,7 +97,7 @@ THE PLUGIN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
 ICE 003768503000024، المقر: 77 شارع محمد سميحة، الطابق 10 رقم 57، الدار البيضاء – المغرب.
 العلامة / المنصة: HYSUITE (hysuite.net).
 
-يُسمح بتثبيت هذه الإضافة واستخدامها فقط للوصول إلى منصة HYSUITE في إطار حساب نشط
+يُسمح باستخدام هذه الإضافة فقط للوصول إلى منصة HYSUITE في إطار حساب نشط
 أو شراكة مع DEVSTUDIOS GROUP، وفق شروط الاستخدام:
 https://hysuite.net/legal/cgu.html
 
