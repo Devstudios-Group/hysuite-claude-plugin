@@ -1,6 +1,5 @@
 ---
 description: Prépare un briefing de rendez-vous HYSUITE à partir du prospect, de l'historique et du catalogue.
-argument-hint: "[date, prospect ou identifiant du rendez-vous]"
 ---
 
 Suis le skill `preparation-rendez-vous`.

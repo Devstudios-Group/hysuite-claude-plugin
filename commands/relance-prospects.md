@@ -1,6 +1,5 @@
 ---
 description: Relance des prospects HYSUITE par template WhatsApp Cloud, après accord explicite.
-argument-hint: "[statut, projet ou nom du prospect]"
 ---
 
 Suis le skill `relance-prospects`.

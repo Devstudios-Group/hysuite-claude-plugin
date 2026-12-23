@@ -1,6 +1,5 @@
 ---
 description: Produit la situation du matin HYSUITE pour la direction, avec faits sourcés et données liées.
-argument-hint: "[période ou périmètre, optionnel]"
 ---
 
 Suis le skill `situation-matin`.
