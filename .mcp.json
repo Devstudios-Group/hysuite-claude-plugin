@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hysuite": {
+      "type": "http",
+      "url": "https://mcp.hysuite.net/mcp"
+    }
+  }
+}
